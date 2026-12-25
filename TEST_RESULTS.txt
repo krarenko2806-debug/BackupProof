@@ -1,0 +1,30 @@
+test_changed_same_size (test_backupproof.BackupProofTests.test_changed_same_size) ... ok
+test_corrupted_zip_crc (test_backupproof.BackupProofTests.test_corrupted_zip_crc) ... ok
+test_directory_symlink (test_backupproof.BackupProofTests.test_directory_symlink) ... ok
+test_duplicate_manifest_key (test_backupproof.BackupProofTests.test_duplicate_manifest_key) ... ok
+test_empty_backup (test_backupproof.BackupProofTests.test_empty_backup) ... ok
+test_extra_file (test_backupproof.BackupProofTests.test_extra_file) ... ok
+test_invalid_manifest (test_backupproof.BackupProofTests.test_invalid_manifest) ... ok
+test_invalid_zip (test_backupproof.BackupProofTests.test_invalid_zip) ... ok
+test_limit_bytes (test_backupproof.BackupProofTests.test_limit_bytes) ... ok
+test_limit_entries (test_backupproof.BackupProofTests.test_limit_entries) ... ok
+test_manifest_hash (test_backupproof.BackupProofTests.test_manifest_hash) ... ok
+test_manifest_not_inside_source (test_backupproof.BackupProofTests.test_manifest_not_inside_source) ... ok
+test_manifest_not_overwritten (test_backupproof.BackupProofTests.test_manifest_not_overwritten) ... ok
+test_missing_empty_directory (test_backupproof.BackupProofTests.test_missing_empty_directory) ... ok
+test_missing_file (test_backupproof.BackupProofTests.test_missing_file) ... ok
+test_nonportable_paths (test_backupproof.BackupProofTests.test_nonportable_paths) ... ok
+test_restore_zip (test_backupproof.BackupProofTests.test_restore_zip) ... ok
+test_verify_directory (test_backupproof.BackupProofTests.test_verify_directory) ... ok
+test_verify_zip (test_backupproof.BackupProofTests.test_verify_zip) ... ok
+test_wrong_archive_content (test_backupproof.BackupProofTests.test_wrong_archive_content) ... ok
+test_zip_case_collision (test_backupproof.BackupProofTests.test_zip_case_collision) ... ok
+test_zip_duplicate (test_backupproof.BackupProofTests.test_zip_duplicate) ... ok
+test_zip_parent_collision (test_backupproof.BackupProofTests.test_zip_parent_collision) ... ok
+test_zip_path_validation (test_backupproof.BackupProofTests.test_zip_path_validation) ... ok
+test_zip_symlink (test_backupproof.BackupProofTests.test_zip_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.173s
+
+OK

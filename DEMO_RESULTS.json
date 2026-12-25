@@ -1,0 +1,63 @@
+{
+  "manifest": {
+    "status": "PASS",
+    "files": 1,
+    "directories": 1,
+    "bytes": 17,
+    "manifest": "manifest.json",
+    "command": "manifest",
+    "version": "0.1.0"
+  },
+  "verify": {
+    "status": "PASS",
+    "expected_files": 1,
+    "actual_files": 1,
+    "expected_bytes": 17,
+    "actual_bytes": 17,
+    "missing_files": [],
+    "extra_files": [],
+    "changed_files": [],
+    "missing_directories": [],
+    "extra_directories": [],
+    "command": "verify",
+    "version": "0.1.0"
+  },
+  "restore-check": {
+    "status": "PASS",
+    "expected_files": 1,
+    "actual_files": 1,
+    "expected_bytes": 17,
+    "actual_bytes": 17,
+    "missing_files": [],
+    "extra_files": [],
+    "changed_files": [],
+    "missing_directories": [],
+    "extra_directories": [],
+    "archive_content": "PASS",
+    "temporary_restore": "verified",
+    "temporary_restore_removed": true,
+    "command": "restore-check",
+    "version": "0.1.0"
+  },
+  "changed_file_demo": {
+    "status": "FAIL",
+    "expected_files": 1,
+    "actual_files": 1,
+    "expected_bytes": 17,
+    "actual_bytes": 16,
+    "missing_files": [],
+    "extra_files": [],
+    "changed_files": [
+      "sample.txt"
+    ],
+    "missing_directories": [],
+    "extra_directories": [],
+    "command": "verify",
+    "version": "0.1.0"
+  },
+  "archive_unchanged": true,
+  "test_environment": {
+    "python": "3.12.16",
+    "platform": "linux"
+  }
+}
